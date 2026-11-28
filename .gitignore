@@ -1,0 +1,7 @@
+# OULAD data (download separately, see data/README.md)
+data/oulad/
+*.zip
+# intermediate files
+results/pred.pkl
+__pycache__/
+.ipynb_checkpoints/
